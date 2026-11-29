@@ -1,452 +1,452 @@
 {
- "generatedAt": "2026-11-22T12:00:03.920Z",
- "from": "2026-11-16",
- "to": "2026-11-22",
+ "generatedAt": "2026-11-29T12:40:04.183Z",
+ "from": "2026-11-23",
+ "to": "2026-11-29",
  "stations": [
   {
-   "id": "salsk",
-   "name": "Сальск",
-   "hours": 46,
-   "thiMean": 46.6,
-   "thiMax": 54.7,
-   "hot72": 0,
-   "hot80": 0
-  },
-  {
-   "id": "bataysk",
-   "name": "Батайск",
-   "hours": 46,
-   "thiMean": 46.9,
-   "thiMax": 54.6,
-   "hot72": 0,
-   "hot80": 0
-  },
-  {
-   "id": "pokrovskoye",
-   "name": "Покровское",
-   "hours": 46,
-   "thiMean": 45.2,
-   "thiMax": 54.6,
-   "hot72": 0,
-   "hot80": 0
-  },
-  {
-   "id": "veselyy",
-   "name": "Весёлый",
-   "hours": 46,
-   "thiMean": 46.7,
-   "thiMax": 54.4,
-   "hot72": 0,
-   "hot80": 0
-  },
-  {
-   "id": "kagalnitskaya",
-   "name": "Кагальницкая",
-   "hours": 46,
-   "thiMean": 46.5,
-   "thiMax": 54.4,
-   "hot72": 0,
-   "hot80": 0
-  },
-  {
-   "id": "matveev_kurgan",
-   "name": "Матвеев Курган",
-   "hours": 46,
-   "thiMean": 44.7,
-   "thiMax": 54.4,
-   "hot72": 0,
-   "hot80": 0
-  },
-  {
-   "id": "yegorlykskaya",
-   "name": "Егорлыкская",
-   "hours": 46,
-   "thiMean": 45.7,
-   "thiMax": 54.2,
-   "hot72": 0,
-   "hot80": 0
-  },
-  {
-   "id": "kuybyshevo",
-   "name": "Куйбышево",
-   "hours": 46,
-   "thiMean": 44.6,
-   "thiMax": 54.2,
-   "hot72": 0,
-   "hot80": 0
-  },
-  {
-   "id": "azov",
-   "name": "Азов",
-   "hours": 46,
-   "thiMean": 46.3,
-   "thiMax": 54.1,
-   "hot72": 0,
-   "hot80": 0
-  },
-  {
-   "id": "zernograd",
-   "name": "Зерноград",
-   "hours": 46,
-   "thiMean": 45.9,
-   "thiMax": 54.1,
-   "hot72": 0,
-   "hot80": 0
-  },
-  {
-   "id": "bagayevskaya",
-   "name": "Багаевская",
-   "hours": 46,
-   "thiMean": 46.3,
-   "thiMax": 53.8,
-   "hot72": 0,
-   "hot80": 0
-  },
-  {
-   "id": "rostov",
-   "name": "Ростов-на-Дону",
-   "hours": 46,
-   "thiMean": 46.2,
-   "thiMax": 53.7,
-   "hot72": 0,
-   "hot80": 0
-  },
-  {
-   "id": "peschanokopskoye",
-   "name": "Песчанокопское",
-   "hours": 46,
-   "thiMean": 45.7,
-   "thiMax": 53.7,
-   "hot72": 0,
-   "hot80": 0
-  },
-  {
-   "id": "chaltyr",
-   "name": "Чалтырь",
-   "hours": 46,
-   "thiMean": 46,
-   "thiMax": 53.6,
-   "hot72": 0,
-   "hot80": 0
-  },
-  {
-   "id": "proletarsk",
-   "name": "Пролетарск",
-   "hours": 46,
-   "thiMean": 46.4,
-   "thiMax": 53.6,
-   "hot72": 0,
-   "hot80": 0
-  },
-  {
-   "id": "tselina",
-   "name": "Целина",
-   "hours": 46,
-   "thiMean": 45.6,
-   "thiMax": 53.6,
+   "id": "remontnoye",
+   "name": "Ремонтное",
+   "hours": 38,
+   "thiMean": 36.4,
+   "thiMax": 52.3,
    "hot72": 0,
    "hot80": 0
   },
   {
    "id": "zavetnoye",
    "name": "Заветное",
-   "hours": 46,
-   "thiMean": 43.9,
-   "thiMax": 53.5,
-   "hot72": 0,
-   "hot80": 0
-  },
-  {
-   "id": "zimovniki",
-   "name": "Зимовники",
-   "hours": 46,
-   "thiMean": 45.1,
-   "thiMax": 53.4,
-   "hot72": 0,
-   "hot80": 0
-  },
-  {
-   "id": "taganrog",
-   "name": "Таганрог",
-   "hours": 46,
-   "thiMean": 46.4,
-   "thiMax": 53.3,
-   "hot72": 0,
-   "hot80": 0
-  },
-  {
-   "id": "orlovskiy",
-   "name": "Орловский",
-   "hours": 46,
-   "thiMean": 45.1,
-   "thiMax": 53.3,
-   "hot72": 0,
-   "hot80": 0
-  },
-  {
-   "id": "bol_martynovka",
-   "name": "Большая Мартыновка",
-   "hours": 46,
-   "thiMean": 45.6,
-   "thiMax": 53.2,
-   "hot72": 0,
-   "hot80": 0
-  },
-  {
-   "id": "romanovskaya",
-   "name": "Романовская",
-   "hours": 46,
-   "thiMean": 45.4,
-   "thiMax": 53.1,
+   "hours": 38,
+   "thiMean": 36.6,
+   "thiMax": 52.1,
    "hot72": 0,
    "hot80": 0
   },
   {
    "id": "dubovskoye",
    "name": "Дубовское",
-   "hours": 46,
-   "thiMean": 44.7,
-   "thiMax": 53.1,
-   "hot72": 0,
-   "hot80": 0
-  },
-  {
-   "id": "volgodonsk",
-   "name": "Волгодонск",
-   "hours": 46,
-   "thiMean": 45.5,
-   "thiMax": 53,
-   "hot72": 0,
-   "hot80": 0
-  },
-  {
-   "id": "semikarakorsk",
-   "name": "Семикаракорск",
-   "hours": 46,
-   "thiMean": 45.8,
-   "thiMax": 52.9,
-   "hot72": 0,
-   "hot80": 0
-  },
-  {
-   "id": "rodionovo_nesv",
-   "name": "Родионово-Несветайская",
-   "hours": 46,
-   "thiMean": 45.4,
-   "thiMax": 52.9,
-   "hot72": 0,
-   "hot80": 0
-  },
-  {
-   "id": "novocherkassk",
-   "name": "Новочеркасск",
-   "hours": 46,
-   "thiMean": 45.1,
-   "thiMax": 52.3,
-   "hot72": 0,
-   "hot80": 0
-  },
-  {
-   "id": "morozovsk",
-   "name": "Морозовск",
-   "hours": 46,
-   "thiMean": 43.7,
-   "thiMax": 52.1,
+   "hours": 38,
+   "thiMean": 37,
+   "thiMax": 50.7,
    "hot72": 0,
    "hot80": 0
   },
   {
    "id": "oblivskaya",
    "name": "Обливская",
-   "hours": 46,
-   "thiMean": 43.8,
-   "thiMax": 52.1,
+   "hours": 38,
+   "thiMean": 36,
+   "thiMax": 50,
    "hot72": 0,
    "hot80": 0
   },
   {
-   "id": "donetsk_ro",
-   "name": "Донецк",
-   "hours": 46,
-   "thiMean": 43.6,
-   "thiMax": 51.9,
+   "id": "peschanokopskoye",
+   "name": "Песчанокопское",
+   "hours": 38,
+   "thiMean": 36.7,
+   "thiMax": 49.5,
    "hot72": 0,
    "hot80": 0
   },
   {
-   "id": "konstantinovsk",
-   "name": "Константиновск",
-   "hours": 46,
-   "thiMean": 44.3,
-   "thiMax": 51.7,
+   "id": "bataysk",
+   "name": "Батайск",
+   "hours": 38,
+   "thiMean": 37.3,
+   "thiMax": 49.4,
    "hot72": 0,
    "hot80": 0
   },
   {
-   "id": "belaya_kalitva",
-   "name": "Белая Калитва",
-   "hours": 46,
-   "thiMean": 44.2,
-   "thiMax": 51.6,
+   "id": "salsk",
+   "name": "Сальск",
+   "hours": 38,
+   "thiMean": 37.5,
+   "thiMax": 49.1,
    "hot72": 0,
    "hot80": 0
   },
   {
-   "id": "remontnoye",
-   "name": "Ремонтное",
-   "hours": 46,
-   "thiMean": 44.2,
-   "thiMax": 51.6,
+   "id": "zimovniki",
+   "name": "Зимовники",
+   "hours": 38,
+   "thiMean": 37,
+   "thiMax": 49.1,
    "hot72": 0,
    "hot80": 0
   },
   {
-   "id": "tacinskaya",
-   "name": "Тацинская",
-   "hours": 46,
-   "thiMean": 44.1,
-   "thiMax": 51.6,
+   "id": "taganrog",
+   "name": "Таганрог",
+   "hours": 38,
+   "thiMean": 37.6,
+   "thiMax": 48.7,
    "hot72": 0,
    "hot80": 0
   },
   {
-   "id": "kamensk",
-   "name": "Каменск-Шахтинский",
-   "hours": 46,
-   "thiMean": 44.3,
-   "thiMax": 51.6,
+   "id": "kagalnitskaya",
+   "name": "Кагальницкая",
+   "hours": 38,
+   "thiMean": 36.5,
+   "thiMax": 48.6,
    "hot72": 0,
    "hot80": 0
   },
   {
-   "id": "krasny_sulin",
-   "name": "Красный Сулин",
-   "hours": 46,
-   "thiMean": 43.9,
-   "thiMax": 51.4,
+   "id": "veselyy",
+   "name": "Весёлый",
+   "hours": 38,
+   "thiMean": 37.2,
+   "thiMax": 48.5,
    "hot72": 0,
    "hot80": 0
   },
   {
-   "id": "shakhty",
-   "name": "Шахты",
-   "hours": 46,
-   "thiMean": 44.4,
-   "thiMax": 51.2,
+   "id": "yegorlykskaya",
+   "name": "Егорлыкская",
+   "hours": 38,
+   "thiMean": 36.2,
+   "thiMax": 48.5,
    "hot72": 0,
    "hot80": 0
   },
   {
-   "id": "vyoshenskaya",
-   "name": "Вёшенская",
-   "hours": 46,
-   "thiMean": 43,
-   "thiMax": 51.2,
+   "id": "kuybyshevo",
+   "name": "Куйбышево",
+   "hours": 38,
+   "thiMean": 35.9,
+   "thiMax": 48.4,
+   "hot72": 0,
+   "hot80": 0
+  },
+  {
+   "id": "chaltyr",
+   "name": "Чалтырь",
+   "hours": 38,
+   "thiMean": 36.5,
+   "thiMax": 48.4,
+   "hot72": 0,
+   "hot80": 0
+  },
+  {
+   "id": "rostov",
+   "name": "Ростов-на-Дону",
+   "hours": 38,
+   "thiMean": 36.9,
+   "thiMax": 48.3,
+   "hot72": 0,
+   "hot80": 0
+  },
+  {
+   "id": "azov",
+   "name": "Азов",
+   "hours": 38,
+   "thiMean": 37.3,
+   "thiMax": 48.2,
+   "hot72": 0,
+   "hot80": 0
+  },
+  {
+   "id": "matveev_kurgan",
+   "name": "Матвеев Курган",
+   "hours": 38,
+   "thiMean": 36,
+   "thiMax": 48.2,
+   "hot72": 0,
+   "hot80": 0
+  },
+  {
+   "id": "pokrovskoye",
+   "name": "Покровское",
+   "hours": 38,
+   "thiMean": 35.9,
+   "thiMax": 48.2,
+   "hot72": 0,
+   "hot80": 0
+  },
+  {
+   "id": "tselina",
+   "name": "Целина",
+   "hours": 38,
+   "thiMean": 36,
+   "thiMax": 48.2,
+   "hot72": 0,
+   "hot80": 0
+  },
+  {
+   "id": "bagayevskaya",
+   "name": "Багаевская",
+   "hours": 38,
+   "thiMean": 36.9,
+   "thiMax": 47.9,
+   "hot72": 0,
+   "hot80": 0
+  },
+  {
+   "id": "proletarsk",
+   "name": "Пролетарск",
+   "hours": 38,
+   "thiMean": 37.8,
+   "thiMax": 47.9,
+   "hot72": 0,
+   "hot80": 0
+  },
+  {
+   "id": "bol_martynovka",
+   "name": "Большая Мартыновка",
+   "hours": 38,
+   "thiMean": 37.2,
+   "thiMax": 47.8,
+   "hot72": 0,
+   "hot80": 0
+  },
+  {
+   "id": "zernograd",
+   "name": "Зерноград",
+   "hours": 38,
+   "thiMean": 35.8,
+   "thiMax": 47.7,
+   "hot72": 0,
+   "hot80": 0
+  },
+  {
+   "id": "volgodonsk",
+   "name": "Волгодонск",
+   "hours": 38,
+   "thiMean": 38.2,
+   "thiMax": 47.5,
    "hot72": 0,
    "hot80": 0
   },
   {
    "id": "sovetskaya",
    "name": "Советская",
-   "hours": 46,
-   "thiMean": 43.2,
-   "thiMax": 51.2,
+   "hours": 38,
+   "thiMean": 35.1,
+   "thiMax": 47.5,
    "hot72": 0,
    "hot80": 0
   },
   {
-   "id": "tarasovskiy",
-   "name": "Тарасовский",
-   "hours": 46,
-   "thiMean": 43.5,
-   "thiMax": 51.2,
+   "id": "romanovskaya",
+   "name": "Романовская",
+   "hours": 38,
+   "thiMean": 37.8,
+   "thiMax": 47.4,
    "hot72": 0,
    "hot80": 0
   },
   {
-   "id": "millerovo",
-   "name": "Миллерово",
-   "hours": 46,
-   "thiMean": 43.2,
-   "thiMax": 51.1,
+   "id": "orlovskiy",
+   "name": "Орловский",
+   "hours": 38,
+   "thiMean": 36.4,
+   "thiMax": 47.1,
    "hot72": 0,
    "hot80": 0
   },
   {
-   "id": "kashary",
-   "name": "Кашары",
-   "hours": 46,
-   "thiMean": 43,
-   "thiMax": 51.1,
+   "id": "rodionovo_nesv",
+   "name": "Родионово-Несветайская",
+   "hours": 38,
+   "thiMean": 36.2,
+   "thiMax": 47,
+   "hot72": 0,
+   "hot80": 0
+  },
+  {
+   "id": "semikarakorsk",
+   "name": "Семикаракорск",
+   "hours": 38,
+   "thiMean": 37,
+   "thiMax": 46.8,
+   "hot72": 0,
+   "hot80": 0
+  },
+  {
+   "id": "novocherkassk",
+   "name": "Новочеркасск",
+   "hours": 38,
+   "thiMean": 35.9,
+   "thiMax": 46.5,
+   "hot72": 0,
+   "hot80": 0
+  },
+  {
+   "id": "donetsk_ro",
+   "name": "Донецк",
+   "hours": 38,
+   "thiMean": 35.3,
+   "thiMax": 46.5,
+   "hot72": 0,
+   "hot80": 0
+  },
+  {
+   "id": "belaya_kalitva",
+   "name": "Белая Калитва",
+   "hours": 38,
+   "thiMean": 36.2,
+   "thiMax": 46.2,
    "hot72": 0,
    "hot80": 0
   },
   {
    "id": "bokovskaya",
    "name": "Боковская",
-   "hours": 46,
-   "thiMean": 42.5,
-   "thiMax": 50.8,
+   "hours": 38,
+   "thiMean": 34.7,
+   "thiMax": 46.2,
    "hot72": 0,
    "hot80": 0
   },
   {
-   "id": "chertkovo",
-   "name": "Чертково",
-   "hours": 46,
-   "thiMean": 42.4,
-   "thiMax": 50.6,
+   "id": "tacinskaya",
+   "name": "Тацинская",
+   "hours": 38,
+   "thiMean": 35.3,
+   "thiMax": 46.1,
    "hot72": 0,
    "hot80": 0
   },
   {
-   "id": "novoshahtinsk",
-   "name": "Новошахтинск",
-   "hours": 46,
-   "thiMean": 43.2,
-   "thiMax": 50.6,
+   "id": "konstantinovsk",
+   "name": "Константиновск",
+   "hours": 38,
+   "thiMean": 35.8,
+   "thiMax": 46,
+   "hot72": 0,
+   "hot80": 0
+  },
+  {
+   "id": "kamensk",
+   "name": "Каменск-Шахтинский",
+   "hours": 38,
+   "thiMean": 35.4,
+   "thiMax": 46,
+   "hot72": 0,
+   "hot80": 0
+  },
+  {
+   "id": "shakhty",
+   "name": "Шахты",
+   "hours": 38,
+   "thiMean": 35.8,
+   "thiMax": 45.8,
+   "hot72": 0,
+   "hot80": 0
+  },
+  {
+   "id": "morozovsk",
+   "name": "Морозовск",
+   "hours": 38,
+   "thiMean": 35.3,
+   "thiMax": 45.5,
+   "hot72": 0,
+   "hot80": 0
+  },
+  {
+   "id": "vyoshenskaya",
+   "name": "Вёшенская",
+   "hours": 38,
+   "thiMean": 35,
+   "thiMax": 45.5,
+   "hot72": 0,
+   "hot80": 0
+  },
+  {
+   "id": "krasny_sulin",
+   "name": "Красный Сулин",
+   "hours": 38,
+   "thiMean": 35.2,
+   "thiMax": 45.5,
+   "hot72": 0,
+   "hot80": 0
+  },
+  {
+   "id": "tarasovskiy",
+   "name": "Тарасовский",
+   "hours": 38,
+   "thiMean": 35.3,
+   "thiMax": 45.4,
    "hot72": 0,
    "hot80": 0
   },
   {
    "id": "ust_donetsk",
    "name": "Усть-Донецкий",
-   "hours": 46,
-   "thiMean": 43.7,
-   "thiMax": 50.5,
+   "hours": 38,
+   "thiMean": 35.5,
+   "thiMax": 45.2,
+   "hot72": 0,
+   "hot80": 0
+  },
+  {
+   "id": "novoshahtinsk",
+   "name": "Новошахтинск",
+   "hours": 38,
+   "thiMean": 34.3,
+   "thiMax": 44.8,
+   "hot72": 0,
+   "hot80": 0
+  },
+  {
+   "id": "kashary",
+   "name": "Кашары",
+   "hours": 38,
+   "thiMean": 34.9,
+   "thiMax": 44.4,
+   "hot72": 0,
+   "hot80": 0
+  },
+  {
+   "id": "millerovo",
+   "name": "Миллерово",
+   "hours": 38,
+   "thiMean": 34.7,
+   "thiMax": 44.3,
    "hot72": 0,
    "hot80": 0
   },
   {
    "id": "kazanskaya",
    "name": "Казанская",
-   "hours": 46,
-   "thiMean": 42,
-   "thiMax": 49.9,
-   "hot72": 0,
-   "hot80": 0
-  },
-  {
-   "id": "gukovo",
-   "name": "Гуково",
-   "hours": 46,
-   "thiMean": 42.4,
-   "thiMax": 49.8,
+   "hours": 38,
+   "thiMean": 34,
+   "thiMax": 43.8,
    "hot72": 0,
    "hot80": 0
   },
   {
    "id": "zverevo",
    "name": "Зверево",
-   "hours": 46,
-   "thiMean": 42.5,
-   "thiMax": 49.4,
+   "hours": 38,
+   "thiMean": 33.5,
+   "thiMax": 43.7,
+   "hot72": 0,
+   "hot80": 0
+  },
+  {
+   "id": "gukovo",
+   "name": "Гуково",
+   "hours": 38,
+   "thiMean": 33.2,
+   "thiMax": 43.6,
+   "hot72": 0,
+   "hot80": 0
+  },
+  {
+   "id": "chertkovo",
+   "name": "Чертково",
+   "hours": 38,
+   "thiMean": 34,
+   "thiMax": 42.6,
    "hot72": 0,
    "hot80": 0
   }
  ],
  "digest": [
   "превышений THI 72 за неделю не зафиксировано",
-  "покрытие архива: 7 дн из 7 (2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-21, 2026-11-22)"
+  "покрытие архива: 7 дн из 7 (2026-11-23, 2026-11-24, 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-28, 2026-11-29)"
  ]
 }
